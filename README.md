@@ -10,6 +10,7 @@ Sab toy versions hain: nakli naam, apni machine pe. Asli customer ka data mat da
 | Ep | Folder | Topic |
 |----|--------|-------|
 | 1 | [ep1-munim](ep1-munim/) | Munim: dukaan ka udhaar bolo, agent khata likhta hai. Gemini sirf chunta hai ki kaunsa function chale; likhna aur jodna Python karta hai (function calling) |
+| 2 | [ep2-hisaab](ep2-hisaab/) | Hisaab: paise wapas aaye to jama karo, sabka baaki ek saath. Gemini function chunta hai, hisaab Python karta hai; saath mein "AI khud jode to?" wala 5 baar ka test |
 
 Aur episodes aa rahe hain.
 
