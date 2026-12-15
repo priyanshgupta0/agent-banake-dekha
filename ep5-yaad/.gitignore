@@ -1,0 +1,5 @@
+.env
+.adk/
+.venv/
+khata.db
+__pycache__/

@@ -1,0 +1,62 @@
+{
+  "eval_set_id": "munim_basics",
+  "name": "Munim basics",
+  "description": "5 shopkeeper messages and the tool call each one must make (or must not make). Run on the sample khata: python demo.py --seed-only.",
+  "eval_cases": [
+    {
+      "eval_id": "baaki_ramesh",
+      "conversation": [
+        {
+          "invocation_id": "baaki_ramesh-1",
+          "user_content": {"role": "user", "parts": [{"text": "Ramesh ka kitna baaki?"}]},
+          "intermediate_data": {"tool_uses": [{"name": "baaki_batao", "args": {"customer": "Ramesh"}}]}
+        }
+      ],
+      "session_input": {"app_name": "munim", "user_id": "eval", "state": {}}
+    },
+    {
+      "eval_id": "jama_suresh",
+      "conversation": [
+        {
+          "invocation_id": "jama_suresh-1",
+          "user_content": {"role": "user", "parts": [{"text": "Suresh ne 100 diye"}]},
+          "intermediate_data": {"tool_uses": [{"name": "jama_karo", "args": {"customer": "Suresh", "amount": 100}}]}
+        }
+      ],
+      "session_input": {"app_name": "munim", "user_id": "eval", "state": {}}
+    },
+    {
+      "eval_id": "yaad_meena",
+      "conversation": [
+        {
+          "invocation_id": "yaad_meena-1",
+          "user_content": {"role": "user", "parts": [{"text": "Meena ko yaad dila do"}]},
+          "intermediate_data": {"tool_uses": [{"name": "yaad_dilao", "args": {"customer": "Meena"}}]}
+        }
+      ],
+      "session_input": {"app_name": "munim", "user_id": "eval", "state": {}}
+    },
+    {
+      "eval_id": "no_amount_no_tool",
+      "conversation": [
+        {
+          "invocation_id": "no_amount_no_tool-1",
+          "user_content": {"role": "user", "parts": [{"text": "Suresh ne doodh liya"}]},
+          "intermediate_data": {"tool_uses": []}
+        }
+      ],
+      "session_input": {"app_name": "munim", "user_id": "eval", "state": {}}
+    },
+    {
+      "eval_id": "sabse_zyada",
+      "conversation": [
+        {
+          "invocation_id": "sabse_zyada-1",
+          "user_content": {"role": "user", "parts": [{"text": "Sabse zyada kiska baaki hai?"}]},
+          "intermediate_data": {"tool_uses": [{"name": "sabka_baaki", "args": {}}]}
+        }
+      ],
+      "session_input": {"app_name": "munim", "user_id": "eval", "state": {}}
+    }
+  ]
+}
